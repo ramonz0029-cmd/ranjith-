@@ -1,0 +1,92 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "720px",
+      "wideSize": "1280px"
+    },
+    "color": {
+      "palette": [
+        {
+          "slug": "void",
+          "color": "#000000",
+          "name": "Void"
+        },
+        {
+          "slug": "starlight",
+          "color": "#f6f1ea",
+          "name": "Starlight"
+        },
+        {
+          "slug": "amber",
+          "color": "#ffb36b",
+          "name": "Amber"
+        },
+        {
+          "slug": "doppler-blue",
+          "color": "#e6f0ff",
+          "name": "Doppler Blue"
+        },
+        {
+          "slug": "doppler-red",
+          "color": "#ff8a3d",
+          "name": "Doppler Red"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "slug": "sans",
+          "name": "Sans",
+          "fontFamily": "\"Inter Tight\", Inter Tight, -apple-system, BlinkMacSystemFont, sans-serif)"
+        },
+        {
+          "slug": "serif",
+          "name": "Serif",
+          "fontFamily": "\"Cormorant Garamond\", Cormorant Garamond, Georgia, serif)"
+        },
+        {
+          "slug": "mono",
+          "name": "Mono",
+          "fontFamily": "\"JetBrains Mono\", JetBrains Mono, monospace)"
+        }
+      ]
+    },
+    "spacing": {
+      "spacingSizes": [
+        {
+          "slug": "sm",
+          "name": "Small",
+          "size": "1rem"
+        },
+        {
+          "slug": "md",
+          "name": "Medium",
+          "size": "2rem"
+        },
+        {
+          "slug": "lg",
+          "name": "Large",
+          "size": "4rem"
+        },
+        {
+          "slug": "xl",
+          "name": "Extra Large",
+          "size": "6rem"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--void)",
+      "text": "var(--wp--preset--color--starlight)"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--sans)"
+    }
+  }
+}

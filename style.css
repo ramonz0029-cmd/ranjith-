@@ -1,0 +1,20 @@
+/*
+Theme Name: PERIGEE
+Theme URI: https://www.openlanding.page/templates/perigee
+Author: OpenLandingPage
+Author URI: https://www.openlanding.page
+Description: At the edge of curved spacetime. A full-screen 3D relativistic Schwarzschild black hole scroll experience and geodesic telemetry observatory.
+Version: 1.0.0
+Requires at least: 6.6
+Tested up to: 6.7
+Requires PHP: 7.4
+License: MIT
+License URI: https://opensource.org/licenses/MIT
+Text Domain: openlanding-perigee
+*/
+
+.olp-embed-stage {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+}
